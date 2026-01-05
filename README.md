@@ -51,6 +51,7 @@ I sometimes write about:
 - build vs buy decisions
 - common mistakes teams make with LLMs
 
+Some articles I wrote on Medium:
 <!-- MEDIUM-STORY-LIST:START -->
 - [Building and Launching Your Discord Bot: A Step-by-Step Guide](https://medium.com/@thomaschaigneau.ai/building-and-launching-your-discord-bot-a-step-by-step-guide-f803f7943d33?source=rss-9e928cd81db0------2)
 - [Build a Python industry-grade package](https://medium.com/@thomaschaigneau.ai/build-a-python-industry-grade-package-88c7fd64c1af?source=rss-9e928cd81db0------2)
@@ -75,13 +76,6 @@ I sometimes write about:
 ### 🔗 Find me elsewhere
 
 <p align="left">
-  <a href="https://medium.com/@thomaschaigneau.ai" target="_blank">Medium</a> ·
   <a href="https://twitter.com/chainyo" target="_blank">X / Twitter</a> ·
   <a href="https://www.linkedin.com/in/thomaschaigneau/" target="_blank">LinkedIn</a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chainyo&show_icons=true&theme=calm" />
 </p>
