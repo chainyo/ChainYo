@@ -1,81 +1,23 @@
 <h1 align="center">Hi, I'm Thomas Chaigneau 👋</h1>
-<h3 align="center">Founder & AI Engineer — building and operating AI products</h3>
+<h3 align="center">Founder of Kubeply — building practical AI infrastructure tools</h3>
 
 <p align="center">
-🇫🇷 Based in France · Working B2B · Shipping production AI
+🇫🇷 Based in France · Building in public · Shipping infrastructure products and tools
 </p>
 
 ---
 
-### 👨‍💻 What I do
+I'm building **[Kubeply](https://kubeply.com/)**: AI infrastructure tooling for teams that need fewer manual checks, clearer production changes, and more confidence in complex systems.
 
-I'm a bootstrapped founder and AI engineer focused on **building AI systems that actually ship**.
+Kubeply starts from the work platform teams already do: rollouts, runbooks, cluster health checks, incident signals, cost drift, AI-readiness gaps, and the maintenance tasks that quietly consume engineering time.
 
-- I work **B2B** with startups on production AI systems (LLMs, data pipelines, infra)
-- I build my own products alongside client work
-- I care a lot about **simplicity, cost control, and real-world constraints**
-
-📫 Contact: **thomas@chainyo.dev**
-
----
-
-### 🚀 Current work
-
-- **Founder — [LocalClip.app](https://localclip.app)**  
-  Building a local-first tool for content creators  
-  Product, engineering, distribution
-
-- **AI Engineer (B2B)**  
-  Working with a US health startup on production AI systems  
-  Focus on delivery, scalability, and cost efficiency
-
----
-
-### 🏆 Selected achievements
-
-- Built and deployed **production ML systems end-to-end** (training → API → infra)
-- Led large-scale **model optimization & inference pipelines**
-- Contributed to open-source ML tooling and model deployment workflows
-- Designed internal tools and demos to make ML usable by non-ML teams
-- Co-founded a local cloud / ML community group (AWS-focused)
-
-(Older OSS / fellowship work is still visible in repositories and commit history.)
-
----
-
-### ✍️ Writing & thinking
-
-I sometimes write about:
-- shipping AI to production
-- infra tradeoffs
-- build vs buy decisions
-- common mistakes teams make with LLMs
-
-Some articles I wrote on Medium:
-<!-- MEDIUM-STORY-LIST:START -->
-- [Building and Launching Your Discord Bot: A Step-by-Step Guide](https://medium.com/@thomaschaigneau.ai/building-and-launching-your-discord-bot-a-step-by-step-guide-f803f7943d33?source=rss-9e928cd81db0------2)
-- [Build a Python industry-grade package](https://medium.com/@thomaschaigneau.ai/build-a-python-industry-grade-package-88c7fd64c1af?source=rss-9e928cd81db0------2)
-- [Boost any Machine Learning model with ONNX conversion](https://towardsdatascience.com/boost-any-machine-learning-model-with-onnx-conversion-de34e1a38266?source=rss-9e928cd81db0------2)
-- [NLP Transformers pipelines with ONNX](https://towardsdatascience.com/nlp-transformers-pipelines-with-onnx-9b890d015723?source=rss-9e928cd81db0------2)
-<!-- MEDIUM-STORY-LIST:END -->
-
----
-
-### 🧰 Tools I use (not exhaustive)
-
-- **AI / Data**: PyTorch, Hugging Face, ONNX, scikit-learn
-- **Backend**: Python, FastAPI, Hono
-- **Frontend**: TypeScript, React, Svelte
-- **Infra**: Docker, Cloudflare, AWS
-- **Databases**: Postgres, SQLite, Redis
-
-(Choice of tools depends on constraints — I don’t believe in fixed stacks.)
+If that sounds close to what your team is dealing with, [I want to hear from you](mailto:thomas@chainyo.dev).
 
 ---
 
 ### 🔗 Find me elsewhere
 
 <p align="left">
-  <a href="https://twitter.com/chainyo" target="_blank">X / Twitter</a> ·
-  <a href="https://www.linkedin.com/in/thomaschaigneau/" target="_blank">LinkedIn</a>
+  <a href="https://x.com/chainyo_ai" target="_blank">X</a> ·
+  <a href="https://www.linkedin.com/in/chainyo/" target="_blank">LinkedIn</a>
 </p>
