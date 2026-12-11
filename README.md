@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Thomas Chaigneau 👋</h1>
 <h3 align="center">Founding MLOps &amp; Data Engineer at <a href="https://github.com/material-difference">@material-difference</a></h3>
 
-<p align="center">🇫🇷 Based in France</p>
+<p align="center">🇬🇧 Based in London, UK</p>
 
 I work on machine learning systems, from the data pipelines that feed models to the infrastructure that runs them in production.
 
