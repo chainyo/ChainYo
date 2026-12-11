@@ -5,6 +5,8 @@
 
 I work on machine learning systems, from the data pipelines that feed models to the infrastructure that runs them in production.
 
+I love using measurements to find bottlenecks, whether I’m tuning GPUs and other hardware or improving cloud infrastructure and DevOps workflows.
+
 ---
 
 ### 🔗 Find me elsewhere
