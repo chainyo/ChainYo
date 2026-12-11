@@ -1,4 +1,4 @@
-![Exploration drill holes intersect a mineral vein beneath layers of folded rock.](assets/mineral-exploration.jpg)
+![A copper-colored mineral vein cuts through folded rock beneath a surface drill rig.](assets/mineral-exploration.jpg)
 
 <h1 align="center">Hi, I'm Thomas Chaigneau 👋</h1>
 <h3 align="center">Founding MLOps &amp; Data Engineer at <a href="https://github.com/material-difference">@material-difference</a></h3>
